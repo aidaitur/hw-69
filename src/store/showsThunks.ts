@@ -1,6 +1,6 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
 import axiosApi from "../axiosApi";
-import { SearchShow, Show } from "../types";
+import type {SearchShow, Show} from "../types";
 
 export const fetchShows = createAsyncThunk<SearchShow[], string>(
     "shows/search",

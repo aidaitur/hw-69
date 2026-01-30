@@ -1,5 +1,5 @@
 import { createSlice } from "@reduxjs/toolkit";
-import { Show, SearchShow } from "../types";
+import type {Show, SearchShow} from "../types";
 import type {RootState} from "../app/store";
 import { fetchShows, fetchShowById } from "./showsThunks";
 
